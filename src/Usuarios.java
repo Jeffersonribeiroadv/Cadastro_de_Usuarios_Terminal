@@ -11,8 +11,11 @@ private int idade;
     public String usuariocadxastrado(){
     return("Nome: " +name+ "idade: " +idade);}
 
+    public String getName() {
+        return name;
+    }
 
-
-
-
+    public int getIdade() {
+        return idade;
+    }
 }

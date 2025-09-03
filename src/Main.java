@@ -17,7 +17,8 @@ public class Main {
            System.out.println("***MENU***");
            System.out.println(" 1 - Cadastrar usuario \n ");
            System.out.println(" 2 - Listar usuarios \n");
-           System.out.println(" 3 - Sair \n");
+           System.out.println(" 3 - Buscar usuarios \n");
+           System.out.println(" 4 - Sair \n");
            opcao = leia.nextInt();
            leia.nextLine();
             switch (opcao){
@@ -42,8 +43,20 @@ public class Main {
                   for(Usuarios usuario : usuariosList){
                       System.out.println(usuario.usuariocadxastrado());
                   }                    break;
+
+
                 case 3 :
-                    sair = 3;
+                   String busca = leia.nextLine();
+                    for(Usuarios usuario : usuariosList) {
+                        if(usuario.getName().equals(busca)){
+                            System.out.println(usuario.usuariocadxastrado());
+                        }
+
+                    }
+                    break;
+
+                case 4 :
+                    sair = 4;
                     break;
             }
 
