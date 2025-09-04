@@ -9,6 +9,7 @@ public class Main {
 
     public static void main(String[] args) {
         List<Usuarios> usuariosList = new ArrayList<>();
+        String resultadodabusca = "";
         int sair = 0;
         Scanner leia = new Scanner(System.in);
         int opcao = 0;
@@ -49,10 +50,14 @@ public class Main {
                    String busca = leia.nextLine();
                     for(Usuarios usuario : usuariosList) {
                         if(usuario.getName().equals(busca)){
-                            System.out.println(usuario.usuariocadxastrado());
+                            resultadodabusca = usuario.usuariocadxastrado();
+                            break;
+                           }
                         }
-
+                    if (resultadodabusca.isEmpty()){
+                        System.out.println("Usuário não Encontrado! \n");
                     }
+                    System.out.println(resultadodabusca);
                     break;
 
                 case 4 :
